@@ -2,18 +2,18 @@
 
 ## ⚙️ Setup (First Time)
 
-### Step 1 — .env file banao
+### Step 1 — Create the .env file
 ```
-backend/.env.example  →  backend/.env  copy karo
+backend/.env.example  →  backend/.env  (copy the file)
 ```
-`.env` file mein apni values daalo:
+Add your own values to the `.env` file:
 ```
 PORT=5000
 MONGO_URI=mongodb+srv://username:password@cluster.mongodb.net/expense-tracker?retryWrites=true&w=majority
-SESSION_SECRET=kuch_bhi_random_string
+SESSION_SECRET=any_random_string
 ```
 
-### Step 2 — Dependencies install karo
+### Step 2 — Install dependencies
 ```bash
 # Backend
 cd backend
@@ -24,7 +24,7 @@ cd ../frontend
 npm install
 ```
 
-### Step 3 — Run karo
+### Step 3 — Run the app
 ```bash
 # Terminal 1 — Backend
 cd backend
@@ -35,15 +35,15 @@ cd frontend
 npm start
 ```
 
-### Step 4 — Browser mein kholo
+### Step 4 — Open in the browser
 ```
 http://localhost:3000
 ```
-Pehli baar **Register** karo, phir Login.
+**Register** the first time, then log in.
 
 ---
 
-## 📦 Packages jo install honge (backend)
+## 📦 Packages installed (backend)
 - express
 - mongoose
 - cors
@@ -54,7 +54,7 @@ Pehli baar **Register** karo, phir Login.
 - express-validator
 - nodemon
 
-## 📦 Packages jo install honge (frontend)
+## 📦 Packages installed (frontend)
 - react, react-dom, react-router-dom
 - axios
 - recharts
